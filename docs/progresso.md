@@ -1,4 +1,15 @@
-# Petopia — onde paramos (2026-12-15)
+# Petopia — onde paramos
+
+## Estado em 2026-12-15: site pronto
+- Os 8 componentes do brief foram feitos, com conteúdo em `src/lib/data.js`.
+- Build OK, 12 testes Playwright passando (`npm run build && npm test`). Screenshots revisados em 1280, 768 e 375.
+- Detector do impeccable sem achados. copy-lint da taste-skill sem FAIL; o único WARN é o "9+ happy dogs helped" do brief.
+- Comandos, Vercel e pendências da cliente estão no README.md. As fotos provisórias estão listadas em `assets/creditos-fotos.md`.
+- Decisões minhas: JS em vez de TS; o About usa foto de cão sozinho, porque não achei uma foto livre de mulher com cão; depoimentos parafraseados e atribuídos de forma genérica; horários sem promessa de noite ou fim de semana; logo com uma pata cheia (a mesma do favicon).
+
+---
+
+## Histórico (notas da pausa anterior)
 
 ## Feito
 - Brief original salvo em `docs/prompt-original.md`.
